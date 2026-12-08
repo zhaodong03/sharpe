@@ -1,0 +1,37 @@
+{
+  "kernel": "applyGradientUpdate",
+  "partition_mode": "application",
+  "selected_design": {
+    "step": 3,
+    "design": {
+      "__PARA__L0": "8",
+      "__PARA__L1": "1"
+    },
+    "result": {
+      "cycles": "178208 (0%)",
+      "latency_source": "rtl_cosim_total_cycles",
+      "lut utilization": "0 (0%)",
+      "FF utilization": "1762 (0%)",
+      "BRAM utilization": "0 (0%)",
+      "DSP utilization": "0 (0%)",
+      "URAM utilization": "0 (0%)",
+      "states": "44",
+      "frequency (MHz)": "101.66236249708466",
+      "estimated area": "6246.0",
+      "registers": "38",
+      "static control steps": "46",
+      "rtl executions": "16",
+      "rtl avg cycles": "11138"
+    }
+  },
+  "verification": {
+    "status": "pass",
+    "detail": "Metrics: Task-metric equivalence passed with abs_tol=0.5 rel_tol=0.0; checked 6 metrics.\nTraining TPR: golden=98.854 candidate=98.854 abs_err=0 limit=0.5\nTraining FPR: golden=0.527797 candidate=0.527797 abs_err=0 limit=0.5\nTraining Error: golden=0.755556 candidate=0.755556 abs_err=0 limit=0.5\nTesting TPR: golden=93.4783 candidate=93.4783 abs_err=0 limit=0.5\nTesting FPR: golden=2.21519 candidate=2.21519 abs_err=0 limit=0.5\nTesting Error: golden=3.8 candidate=3.8 abs_err=0 limit=0.5\nValues: Numeric equivalence passed with abs_tol=1e-06 rel_tol=0.001; checked 60 values."
+  },
+  "files": {
+    "applyGradientUpdate.cpp": "0eb40654d4caaae5436daf1d0de61b69bacc143bbbdef28f1a588ee02e4f7330",
+    "sgd_sw.h": "715446443f267777ea197641d16d75cfa61326099a47911e602e0b509c2de371",
+    "sw_host.cpp": "129e4eb572e004656dc5ce5a785ef6cacb57158c16078a2c9331e516f2af31e2",
+    "typedefs.h": "43eee7694556f979b0602cfd6dceea270ad80ac26219002f539f4e685bf7f0c1"
+  }
+}

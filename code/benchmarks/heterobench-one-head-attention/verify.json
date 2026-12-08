@@ -1,0 +1,29 @@
+{
+  "name": "heterobench-one-head-attention",
+  "sources": [
+    "benchmarks/heterobench-one-head-attention/host.cpp",
+    "benchmarks/heterobench-one-head-attention/reference/matmul.cpp",
+    "benchmarks/heterobench-one-head-attention/reference/softmax.cpp",
+    "benchmarks/heterobench-one-head-attention/reference/transpose.cpp"
+  ],
+  "candidate_sources": [
+    "benchmarks/heterobench-one-head-attention/host.cpp"
+  ],
+  "original_kernel": "benchmarks/heterobench-one-head-attention/reference.cpp",
+  "original_top": "suite_one_head_attention",
+  "include_dirs": [
+    "benchmarks/heterobench-one-head-attention",
+    "benchmarks/heterobench-one-head-attention/reference/include"
+  ],
+  "defines": [],
+  "force_includes": [
+    "stdint.h"
+  ],
+  "language": "c++",
+  "compiler": "g++",
+  "std": "c++14",
+  "abs_tol": 1e-09,
+  "rel_tol": 1e-09,
+  "output_artifact": "outputs.txt",
+  "partition_mode": "application"
+}

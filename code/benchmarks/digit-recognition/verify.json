@@ -1,0 +1,26 @@
+{
+  "name": "digit-recognition",
+  "partition_mode": "application",
+  "sources": [
+    "benchmarks/digit-recognition/src/host/digit_recognition.cpp",
+    "benchmarks/digit-recognition/src/host/utils.cpp",
+    "benchmarks/digit-recognition/src/host/check_result.cpp"
+  ],
+  "original_kernel": "benchmarks/digit-recognition/src/sw/digitrec_sw.cpp",
+  "original_top": "DigitRec_sw",
+  "include_dirs": [
+    "benchmarks/digit-recognition/src/host",
+    "benchmarks/digit-recognition/src/sw"
+  ],
+  "defines": [
+    "SW"
+  ],
+  "output_artifact": "outputs.txt",
+  "compiler": "g++",
+  "std": "c++14",
+  "candidate_sources": [
+    "benchmarks/digit-recognition/src/host/digit_recognition.cpp",
+    "benchmarks/digit-recognition/src/host/utils.cpp",
+    "benchmarks/digit-recognition/src/host/check_result.cpp"
+  ]
+}

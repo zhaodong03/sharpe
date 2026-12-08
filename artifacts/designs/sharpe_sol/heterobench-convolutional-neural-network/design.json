@@ -1,0 +1,39 @@
+{
+  "kernel": "conv_relu_pool",
+  "partition_mode": "application",
+  "selected_design": {
+    "step": 1,
+    "design": {
+      "__PARA__L0": "1",
+      "__PARA__L1": "1",
+      "__PARA__L2": "8",
+      "__PARA__L3": "1",
+      "__PARA__L4": "1"
+    },
+    "result": {
+      "cycles": "45138 (0%)",
+      "latency_source": "rtl_cosim_total_cycles",
+      "lut utilization": "0 (0%)",
+      "FF utilization": "18284 (0%)",
+      "BRAM utilization": "0 (0%)",
+      "DSP utilization": "0 (0%)",
+      "URAM utilization": "0 (0%)",
+      "states": "457",
+      "frequency (MHz)": "100.04802293094868",
+      "estimated area": "26298.0",
+      "registers": "307",
+      "static control steps": "458",
+      "rtl executions": "3",
+      "rtl avg cycles": "15046"
+    }
+  },
+  "verification": {
+    "status": "pass",
+    "detail": "Numeric equivalence passed with abs_tol=1e-09 rel_tol=1e-09; checked 3963 values."
+  },
+  "files": {
+    "conv_relu_pool.cpp": "888bb9a7de64bcd672f3dca75e8c7e530714f2f0be9f45bdd97f0536a31ee193",
+    "sw_host.cpp": "0ca20f6cfa57d3d5642384f4061e3476f03904c6c8f4189ec896f07098c9d4aa",
+    "typedefs.h": "5990684f7a80e65c392ddff4e826bafeb869dad7648ed3643053e9ee4a3f2b75"
+  }
+}

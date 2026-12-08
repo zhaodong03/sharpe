@@ -1,0 +1,43 @@
+{
+  "name": "heterobench-convolutional-neural-network",
+  "sources": [
+    "benchmarks/heterobench-convolutional-neural-network/host.cpp",
+    "benchmarks/heterobench-convolutional-neural-network/reference/conv2d.cpp",
+    "benchmarks/heterobench-convolutional-neural-network/reference/dot_add.cpp",
+    "benchmarks/heterobench-convolutional-neural-network/reference/max_pooling.cpp",
+    "benchmarks/heterobench-convolutional-neural-network/reference/pad_input.cpp",
+    "benchmarks/heterobench-convolutional-neural-network/reference/relu.cpp",
+    "benchmarks/heterobench-convolutional-neural-network/reference/softmax.cpp"
+  ],
+  "candidate_sources": [
+    "benchmarks/heterobench-convolutional-neural-network/host.cpp"
+  ],
+  "original_kernel": "benchmarks/heterobench-convolutional-neural-network/reference.cpp",
+  "original_top": "suite_convolutional_neural_network",
+  "include_dirs": [
+    "benchmarks/heterobench-convolutional-neural-network",
+    "benchmarks/heterobench-convolutional-neural-network/reference/include"
+  ],
+  "defines": [
+    "CONV2D_STRIDE=1",
+    "CONV2D_PADDING=1",
+    "CONV2D_BIAS=0.1",
+    "POOLING_SIZE=2",
+    "POOLING_STRIDE=2",
+    "INPUT_SIZE_H=16",
+    "INPUT_SIZE_W=16",
+    "CONV_KERNEL_SIZE_H=3",
+    "CONV_KERNEL_SIZE_W=3",
+    "FULL_CONNECT_LAYER_SIZE_W=16"
+  ],
+  "force_includes": [
+    "stdint.h"
+  ],
+  "language": "c++",
+  "compiler": "g++",
+  "std": "c++14",
+  "abs_tol": 1e-09,
+  "rel_tol": 1e-09,
+  "output_artifact": "outputs.txt",
+  "partition_mode": "application"
+}

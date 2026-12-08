@@ -1,0 +1,35 @@
+{
+  "kernel": "optical_flow_kernel",
+  "partition_mode": "application",
+  "selected_design": {
+    "step": 0,
+    "design": {
+      "__PARA__L0": "1"
+    },
+    "result": {
+      "cycles": "250958188 (0%)",
+      "latency_source": "rtl_cosim_total_cycles",
+      "lut utilization": "0 (0%)",
+      "FF utilization": "25176 (0%)",
+      "BRAM utilization": "0 (0%)",
+      "DSP utilization": "0 (0%)",
+      "URAM utilization": "0 (0%)",
+      "states": "507",
+      "frequency (MHz)": "100.0",
+      "estimated area": "",
+      "registers": "593",
+      "static control steps": "504",
+      "rtl executions": "1",
+      "rtl avg cycles": "250958188"
+    }
+  },
+  "verification": {
+    "status": "pass",
+    "detail": "Functional equivalence verified against golden reference."
+  },
+  "files": {
+    "optical_flow_kernel.cpp": "6b39a0d421539045efa99ddab9f82262d2047159f01041468f01b700354d401a",
+    "sw_host.cpp": "390a840a0d09e3760b92fdf864592861658d7fc2ec2f21318f0e9c62b45ec159",
+    "typedefs.h": "c2776aad77ee1c59ca0c641ef27f8127e3cb7dfa1e3e571f51ed53265337ae9b"
+  }
+}

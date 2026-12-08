@@ -1,0 +1,48 @@
+{
+  "name": "optical-flow",
+  "partition_mode": "application",
+  "sources": [
+    "benchmarks/optical-flow/src/host/optical_flow_host.cpp",
+    "benchmarks/optical-flow/src/host/utils.cpp",
+    "benchmarks/optical-flow/src/host/check_result.cpp",
+    "benchmarks/optical-flow/imageLib/Convert.cpp",
+    "benchmarks/optical-flow/imageLib/Convolve.cpp",
+    "benchmarks/optical-flow/imageLib/flowIO.cpp",
+    "benchmarks/optical-flow/imageLib/Image.cpp",
+    "benchmarks/optical-flow/imageLib/ImageIO.cpp",
+    "benchmarks/optical-flow/imageLib/RefCntMem.cpp"
+  ],
+  "original_kernel": "benchmarks/optical-flow/src/sw/optical_flow_sw.cpp",
+  "original_top": "optical_flow_sw",
+  "include_dirs": [
+    "benchmarks/optical-flow/src/host",
+    "benchmarks/optical-flow/src/sw",
+    "benchmarks/optical-flow/imageLib"
+  ],
+  "defines": [
+    "SW"
+  ],
+  "force_includes": [
+    "iostream"
+  ],
+  "run_args": [
+    "-p",
+    "{root}/benchmarks/optical-flow/datasets/current",
+    "-o",
+    "output.flo"
+  ],
+  "output_artifact": "output.flo",
+  "compiler": "g++",
+  "std": "c++14",
+  "candidate_sources": [
+    "benchmarks/optical-flow/src/host/optical_flow_host.cpp",
+    "benchmarks/optical-flow/src/host/utils.cpp",
+    "benchmarks/optical-flow/src/host/check_result.cpp",
+    "benchmarks/optical-flow/imageLib/Convert.cpp",
+    "benchmarks/optical-flow/imageLib/Convolve.cpp",
+    "benchmarks/optical-flow/imageLib/flowIO.cpp",
+    "benchmarks/optical-flow/imageLib/Image.cpp",
+    "benchmarks/optical-flow/imageLib/ImageIO.cpp",
+    "benchmarks/optical-flow/imageLib/RefCntMem.cpp"
+  ]
+}

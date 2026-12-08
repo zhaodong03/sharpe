@@ -1,0 +1,46 @@
+{
+  "name": "spam-filter",
+  "partition_mode": "application",
+  "sources": [
+    "benchmarks/spam-filter/src/host/spam_filter.cpp",
+    "benchmarks/spam-filter/src/host/utils.cpp",
+    "benchmarks/spam-filter/src/host/check_result.cpp"
+  ],
+  "original_kernel": "benchmarks/spam-filter/src/sw/sgd_sw.cpp",
+  "original_top": "SgdLR_sw",
+  "include_dirs": [
+    "benchmarks/spam-filter/src/host",
+    "benchmarks/spam-filter/src/sw"
+  ],
+  "defines": [
+    "SW"
+  ],
+  "force_includes": [
+    "iostream"
+  ],
+  "run_args": [
+    "-p",
+    "{root}/benchmarks/spam-filter/data"
+  ],
+  "compare_keys": [
+    "Training TPR",
+    "Training FPR",
+    "Training Error",
+    "Testing TPR",
+    "Testing FPR",
+    "Testing Error"
+  ],
+  "output_artifact": "output.txt",
+  "compiler": "g++",
+  "std": "c++14",
+  "candidate_sources": [
+    "benchmarks/spam-filter/src/host/spam_filter.cpp",
+    "benchmarks/spam-filter/src/host/utils.cpp",
+    "benchmarks/spam-filter/src/host/check_result.cpp"
+  ],
+  "abs_tol": 1e-06,
+  "rel_tol": 0.001,
+  "metric_abs_tol": 0.5,
+  "metric_rel_tol": 0.0,
+  "tolerance_note": "Loose policy fixed before the run (2026-11-18): trained parameters rel<=1e-3 (abs floor 1e-6); six task metrics abs<=0.5 percentage points. Bambu has no expf unit, so a Repair approximation is expected."
+}

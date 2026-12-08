@@ -1,0 +1,31 @@
+{
+  "name": "heterobench-canny-edge-detection",
+  "sources": [
+    "benchmarks/heterobench-canny-edge-detection/host.cpp",
+    "benchmarks/heterobench-canny-edge-detection/reference/double_thresholding.cpp",
+    "benchmarks/heterobench-canny-edge-detection/reference/edge_thinning.cpp",
+    "benchmarks/heterobench-canny-edge-detection/reference/gaussian_filter.cpp",
+    "benchmarks/heterobench-canny-edge-detection/reference/gradient_intensity_direction.cpp",
+    "benchmarks/heterobench-canny-edge-detection/reference/hysteresis.cpp"
+  ],
+  "candidate_sources": [
+    "benchmarks/heterobench-canny-edge-detection/host.cpp"
+  ],
+  "original_kernel": "benchmarks/heterobench-canny-edge-detection/reference.cpp",
+  "original_top": "suite_canny_edge_detection",
+  "include_dirs": [
+    "benchmarks/heterobench-canny-edge-detection",
+    "benchmarks/heterobench-canny-edge-detection/reference/include"
+  ],
+  "defines": [],
+  "force_includes": [
+    "stdint.h"
+  ],
+  "language": "c++",
+  "compiler": "g++",
+  "std": "c++14",
+  "abs_tol": 0,
+  "rel_tol": 0,
+  "output_artifact": "outputs.txt",
+  "partition_mode": "application"
+}

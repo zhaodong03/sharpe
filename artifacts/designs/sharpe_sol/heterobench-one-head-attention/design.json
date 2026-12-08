@@ -1,0 +1,45 @@
+{
+  "kernel": "attention_inplace_kernel",
+  "partition_mode": "application",
+  "selected_design": {
+    "step": 0,
+    "design": {
+      "__PARA__L0": "1",
+      "__PARA__L1": "1",
+      "__PARA__L2": "1",
+      "__PARA__L3": "1",
+      "__PARA__L4": "1",
+      "__PARA__L5": "1",
+      "__PARA__L6": "1",
+      "__PARA__L7": "1",
+      "__PARA__L8": "1",
+      "__PARA__L9": "1",
+      "__PARA__L10": "1"
+    },
+    "result": {
+      "cycles": "85659 (0%)",
+      "latency_source": "rtl_cosim_total_cycles",
+      "lut utilization": "0 (0%)",
+      "FF utilization": "30078 (0%)",
+      "BRAM utilization": "0 (0%)",
+      "DSP utilization": "0 (0%)",
+      "URAM utilization": "0 (0%)",
+      "states": "16637",
+      "frequency (MHz)": "100.0",
+      "estimated area": "1.7976931348623157",
+      "registers": "543",
+      "static control steps": "16373",
+      "rtl executions": "3",
+      "rtl avg cycles": "28553"
+    }
+  },
+  "verification": {
+    "status": "pass",
+    "detail": "Numeric equivalence passed with abs_tol=1e-09 rel_tol=1e-09; checked 768 values."
+  },
+  "files": {
+    "attention_inplace_kernel.cpp": "63dc57e51475fd905cddd583bea487b50155766e4785066a2d2ca71b1adcd10b",
+    "sw_host.cpp": "aba55d1d951bf4ddb324e9b0bdeb51f6edbb4024907628c139e359f6295e4bab",
+    "typedefs.h": "d536ab9992a360ac651ee7f1ef59f2c1e5f834c832776529cc1015fe01c206f9"
+  }
+}

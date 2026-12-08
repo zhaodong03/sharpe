@@ -1,0 +1,46 @@
+method,benchmark,status,hw_top,cycles,hw_calls,share,ff,dsp,best_pragmas,default_cycles,api_calls,input_tokens,output_tokens,usd,minutes,mapper_calls,fallback_rounds,repairs,asic_cell_area_um2
+sharpe_sol,3d-rendering,pass,rendering_hw,3193895,1,0.9999630709649482,5460,66,default,3193895,2,9686,6744,0.086812,7.795,2,0,-,4952661.979897
+oneshot_sol,3d-rendering,pass,rendering_kernel,3193895,1,0.9999630709649482,5460,66,,,1,5678,3084,0.042196,1.0813084395835175,,,,4952661.979897
+sharpe_sol,digit-recognition,pass,digitrec_kernel,252252238,1,0.9999998601576762,6501,4,"{""__PARA__L0"": ""2""}",252253238,2,6255,3679,0.0493,508.4866666666667,2,0,-,41560.106
+oneshot_sol,digit-recognition,pass,DigitRec_hw,252253238,1,0.9999998601576762,3607,4,,,1,3956,1937,0.027282,77.93932519998634,,,,24832.43
+sharpe_sol,spam-filter,pass,applyGradientUpdate,178208,16,0.44045715635912636,1762,0,"{""__PARA__L0"": ""8""}",,5,18584,8949,0.126658,7.208333333333333,4,2,frontend_error:repaired,329981.512
+oneshot_sol,spam-filter,pass,gradientAndUpdate,184352,16,0.44045715635912636,1122,0,,,1,7613,1658,0.031806,0.8890146097207131,,,,327504.52
+sharpe_sol,face-detection,pass,face_detect_pyramid,35054729,1,0.9999988009263285,10180,36,default,35054729,3,16356,14229,0.175002,17.7,3,0,-,
+oneshot_sol,face-detection,pass,cascadeClassifier,32228537,118454,0.8266041743318298,5877,27,,,1,17226,3774,0.072192,12.120603772233396,,,,96313.28
+sharpe_sol,optical-flow,pass,gradient_xy_calc,33526972,1,0.11407747915670254,3016,0,default,33526972,6,40399,18910,0.269898,397.5783333333333,3,1,frontend_error:repaired;frontend_error:verification_failed;frontend_error:repaired,31339.854
+oneshot_sol,optical-flow,verification_failed,gradient_weight_x,,,,,,,,1,5316,3280,0.043432,0.39392743333398056,,,,
+sharpe_sol,heterobench-canny-edge-detection,pass,canny_pipeline_inplace,121779,3,0.9955186578954928,8071,0,default,121779,5,23629,12443,0.171688,9.229999999999999,3,0,unsupported_intrinsic:repaired,437472.112
+oneshot_sol,heterobench-canny-edge-detection,pass,gaussian_filter_hw,41646,3,0.2035446242879103,2769,6,,,1,6068,2873,0.040866,1.0704869590195207,,,,34139.238
+sharpe_sol,heterobench-convolutional-neural-network,pass,conv_relu_pool,45138,3,0.7542624879666274,18284,0,"{""__PARA__L2"": ""8""}",51228,4,20467,9373,0.134664,5.555000000000001,3,0,-,633844.218001
+oneshot_sol,heterobench-convolutional-neural-network,pass,cnn_conv_relu_pool,71292,3,0.7564955707201289,8109,0,,,1,6816,2426,0.037892,1.4703472249985983,,,,618619.442001
+sharpe_sol,heterobench-one-head-attention,pass,attention_inplace_kernel,85659,3,0.9681162396672999,30078,0,default,85659,5,24823,10941,0.159056,66.70833333333333,3,0,unsupported_intrinsic:repaired,
+oneshot_sol,heterobench-one-head-attention,pass,attention_scores,20094,3,0.2778023925564909,1982,0,,,1,5905,2776,0.03957,1.0986348590309112,,,,46675.552
+sharpe_sol,heterobench-parallelize-particle,pass,particle_simulation_kernel,81963,3,0.9751430853187808,10985,0,"{""__PARA__L0"": ""8""}",82089,3,12855,7378,0.09949,5.526666666666667,2,0,unsupported_intrinsic:repaired,1749155.618015
+oneshot_sol,heterobench-parallelize-particle,hls_or_cosim_failed,hw_particle_simulation,,,0.9741935483870968,,,,,1,5675,3223,0.04358,0.7875823680699493,,,,
+sharpe_luna,3d-rendering,pass,rendering_hw,3193895,1,0.9999625041896996,5460,66,default,3193895,2,9686,11690,0.0068136,8.426666666666668,2,0,-,
+oneshot_luna,3d-rendering,pass,rendering_hw,3193895,1,0.9999617596589998,5460,66,,,1,5678,4783,0.0029593,1.2826530819487136,,,,
+sharpe_luna,digit-recognition,pass,digitrec_kernel,252252238,1,0.9999998613086416,6501,4,"{""__PARA__L0"": ""2""}",252253238,2,6255,5951,0.003601,572.4516666666666,2,0,-,
+oneshot_luna,digit-recognition,pass,DigitRec_hw,252253238,1,0.9999998601576762,3607,4,,,1,3956,3083,0.0019371,78.06766169861658,,,,
+sharpe_luna,spam-filter,fail,,,,,,,,,10,52691,28053,0.0192956,7.953333333333333,6,3,unsupported_intrinsic:verification_failed;unsupported_intrinsic:verification_failed;unsupported_intrinsic:verification_failed;unsupported_intrinsic:verification_failed,
+oneshot_luna,spam-filter,verification_failed,sgd_lr_kernel,,,,,,,,1,7613,2684,0.0021033000000000002,0.593144265965869,,,,
+sharpe_luna,face-detection,pass,scaleAndIntegral,2689211,12,0.036644595391157,9535,72,"{""__PARA__L0"": ""8""}",3094931,3,16269,16345,0.0097994,7.666666666666667,3,0,-,
+oneshot_luna,face-detection,pass,face_detect_kernel,35053093,1,0.9999981584761796,10116,36,,,1,17226,6738,0.0050916,4.743606192346973,,,,
+sharpe_luna,optical-flow,pass,optical_flow_kernel,250958188,1,0.9769263567536243,25176,0,default,250958188,3,13706,18744,0.0107426,66.435,3,0,-,
+oneshot_luna,optical-flow,verification_failed,optical_flow_kernel,,,,,,,,1,5316,5424,0.0032435999999999997,0.902957845130004,,,,
+sharpe_luna,heterobench-canny-edge-detection,pass,canny_pipeline_hw,496161,3,0.9967148960614656,16429,0,"{""__PARA__L1"": ""8""}",501279,5,24982,18364,0.0116802,7.986666666666666,3,0,unsupported_intrinsic:repaired,
+oneshot_luna,heterobench-canny-edge-detection,hls_or_cosim_failed,canny_pipeline_kernel,,,0.9955266368442456,,,,,1,6068,5750,0.0034818,1.2950523041693183,,,,
+sharpe_luna,heterobench-convolutional-neural-network,pass,cnn_conv_relu_pool_inplace,59145,3,0.8380862453127548,24720,0,"{""__PARA__L0"": ""8""}",84915,3,18116,11081,0.0073521,6.196666666666667,3,0,-,
+oneshot_luna,heterobench-convolutional-neural-network,pass,conv_relu_pool_kernel,51228,3,0.7528089887640449,7527,0,,,1,6816,3356,0.0023596,1.4931458777670439,,,,
+sharpe_luna,heterobench-one-head-attention,pass,attention_hw,122094,3,0.9852308048728691,22780,0,"{""__PARA__L2"": ""4""}",122196,4,17841,12070,0.0078191,32.778333333333336,3,0,-,
+oneshot_luna,heterobench-one-head-attention,pass,attention_kernel,107323,3,0.9831845141106693,25600,0,,,1,5905,4587,0.002884,1.8553782861020105,,,,
+sharpe_luna,heterobench-parallelize-particle,pass,particle_simulation_hw,70101,3,0.975563009103977,12173,0,"{""__PARA__L1"": ""8""}",70227,4,15159,9118,0.006074899999999999,6.075,2,0,unsupported_intrinsic:repaired,
+oneshot_luna,heterobench-parallelize-particle,hls_or_cosim_failed,particle_force_move_kernel,,,0.9711459834118609,,,,,1,5675,3555,0.002345,0.9868000999791547,,,,
+profiling_extraction,3d-rendering,pass,rasterization2,3144916,3192,0.8243785982263728,2246,54,,,0,,,0.0,0.9,,,,32848.606
+profiling_extraction,digit-recognition,hls_or_cosim_failed,update_knn,,,0.24343401569420875,,,,,0,,,0.0,242.7,,,,
+profiling_extraction,spam-filter,hls_or_cosim_failed,updateParameter,,,0.5947775237364056,,,,,0,,,0.0,1.9,,,,
+profiling_extraction,face-detection,pass,processImage,33155661,12,0.9693175956319043,8534,27,,,0,,,0.0,2.4,,,,
+profiling_extraction,optical-flow,pass,tensor_weight_x,38774354,1,0.2630397538233747,3935,0,,,0,,,0.0,7.7,,,,41019.328
+profiling_extraction,heterobench-canny-edge-detection,hls_or_cosim_failed,gradient_intensity_direction,,,0.6831943157244362,,,,,0,,,0.0,0.4,,,,
+profiling_extraction,heterobench-convolutional-neural-network,pass,conv2d,88029,3,0.7338461949408339,4500,27,,,0,,,0.0,1.0,,,,105135.436
+profiling_extraction,heterobench-one-head-attention,pass,matmul,45330,6,0.5539705577441426,2307,27,,,0,,,0.0,0.8,,,,62674.654
+profiling_extraction,heterobench-parallelize-particle,hls_or_cosim_failed,compute_forces_static,,,0.674242732262655,,,,,0,,,0.0,0.3,,,,

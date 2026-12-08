@@ -1,0 +1,38 @@
+{
+  "kernel": "scaleAndIntegral",
+  "partition_mode": "application",
+  "selected_design": {
+    "step": 3,
+    "design": {
+      "__PARA__L0": "8",
+      "__PARA__L1": "1"
+    },
+    "result": {
+      "cycles": "2689211 (0%)",
+      "latency_source": "rtl_cosim_total_cycles",
+      "lut utilization": "0 (0%)",
+      "FF utilization": "9535 (0%)",
+      "BRAM utilization": "0 (0%)",
+      "DSP utilization": "72 (0%)",
+      "URAM utilization": "0 (0%)",
+      "states": "99",
+      "frequency (MHz)": "100.0",
+      "estimated area": "10840.0",
+      "registers": "232",
+      "static control steps": "99",
+      "rtl executions": "12",
+      "rtl avg cycles": "224100"
+    }
+  },
+  "verification": {
+    "status": "pass",
+    "detail": "Functional equivalence verified against golden reference."
+  },
+  "files": {
+    "haar_dataEWC_with_partitioning.h": "a0e661ffacaaf926b67ddfe7b6ec21310c4e2b3649a8cd0013aabbbdb89e34ca",
+    "haar_dataRcc_with_partitioning.h": "e8ab79f791d8087f2652f2592f122553defd53dd9c0c66fbefcc16c9293ea4e0",
+    "scaleAndIntegral.cpp": "e4bf416b3c85815ec82d35f07565418f30cd807d4ff9123bcf277b92d2df8c37",
+    "sw_host.cpp": "dc9506a86d0dcccfdb7291cb27346d5f88ee297e861939b893b47d4d4917f09d",
+    "typedefs.h": "2a379b59f713e396e533aaf2c3c31042ede46397506b57c4dbceaaed59be393f"
+  }
+}

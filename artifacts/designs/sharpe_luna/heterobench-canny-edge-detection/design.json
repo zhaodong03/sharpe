@@ -1,0 +1,43 @@
+{
+  "kernel": "canny_pipeline_hw",
+  "partition_mode": "application",
+  "selected_design": {
+    "step": 2,
+    "design": {
+      "__PARA__L0": "1",
+      "__PARA__L1": "8",
+      "__PARA__L2": "1",
+      "__PARA__L3": "1",
+      "__PARA__L4": "1",
+      "__PARA__L5": "1",
+      "__PARA__L6": "1",
+      "__PARA__L7": "1",
+      "__PARA__L8": "1"
+    },
+    "result": {
+      "cycles": "496161 (0%)",
+      "latency_source": "rtl_cosim_total_cycles",
+      "lut utilization": "0 (0%)",
+      "FF utilization": "16429 (0%)",
+      "BRAM utilization": "0 (0%)",
+      "DSP utilization": "0 (0%)",
+      "URAM utilization": "0 (0%)",
+      "states": "796",
+      "frequency (MHz)": "100.0",
+      "estimated area": "",
+      "registers": "386",
+      "static control steps": "774",
+      "rtl executions": "3",
+      "rtl avg cycles": "165387"
+    }
+  },
+  "verification": {
+    "status": "pass",
+    "detail": "Functional equivalence verified against golden reference."
+  },
+  "files": {
+    "canny_pipeline_hw.cpp": "83e29387c33a00f9353903452ebac9b27933f856cb076170a1898e7229ab665a",
+    "sw_host.cpp": "5b1e34f599aa879b0031bca9b2a3adfbca189bb3bbfc79092ad055c2100fee4c",
+    "typedefs.h": "29d1298b903e7a4e8817a3033004cc1c81f3a5cec75993cf9eed7ab688b88a2e"
+  }
+}

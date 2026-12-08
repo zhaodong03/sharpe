@@ -1,0 +1,35 @@
+{
+  "kernel": "rendering_hw",
+  "partition_mode": "application",
+  "selected_design": {
+    "step": 0,
+    "design": {
+      "__PARA__L0": "1"
+    },
+    "result": {
+      "cycles": "3193895 (0%)",
+      "latency_source": "rtl_cosim_total_cycles",
+      "lut utilization": "0 (0%)",
+      "FF utilization": "5460 (0%)",
+      "BRAM utilization": "0 (0%)",
+      "DSP utilization": "66 (0%)",
+      "URAM utilization": "0 (0%)",
+      "states": "60",
+      "frequency (MHz)": "100.89595603918156",
+      "estimated area": "12187.0",
+      "registers": "208",
+      "static control steps": "62",
+      "rtl executions": "1",
+      "rtl avg cycles": "3193895"
+    }
+  },
+  "verification": {
+    "status": "pass",
+    "detail": "Functional equivalence verified against golden reference."
+  },
+  "files": {
+    "rendering_hw.cpp": "8f9e1af06eda9a41e6d0f7e0a61a740cc3bbea2d256f2e22911083ee30d17819",
+    "sw_host.cpp": "d4b16f28b223253e52dbf59603a12207def2186c9c55601860590ed0aff7860d",
+    "typedefs.h": "311fdfc196db6e1b66db135e09358853cfbfe237826b0abf55b6180ad6f1542f"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "kernel": "gradient_xy_calc",
+  "partition_mode": "application",
+  "selected_design": {
+    "step": 0,
+    "design": {
+      "__PARA__L0": "1"
+    },
+    "result": {
+      "cycles": "33526972 (0%)",
+      "latency_source": "rtl_cosim_total_cycles",
+      "lut utilization": "0 (0%)",
+      "FF utilization": "3016 (0%)",
+      "BRAM utilization": "0 (0%)",
+      "DSP utilization": "0 (0%)",
+      "URAM utilization": "0 (0%)",
+      "states": "52",
+      "frequency (MHz)": "100.0",
+      "estimated area": "10584.0",
+      "registers": "68",
+      "static control steps": "52",
+      "rtl executions": "1",
+      "rtl avg cycles": "33526972"
+    }
+  },
+  "verification": {
+    "status": "pass",
+    "detail": "Functional equivalence verified against golden reference."
+  },
+  "files": {
+    "gradient_xy_calc.cpp": "08c232c38a86a347112b05e4dddda17329dc208d38168c55103efd913ee2ed2b",
+    "sw_host.cpp": "d6a0b3cc984508496fd40ea9db21c55553202d087a89992227c761c86141dc06",
+    "typedefs.h": "c2776aad77ee1c59ca0c641ef27f8127e3cb7dfa1e3e571f51ed53265337ae9b"
+  }
+}

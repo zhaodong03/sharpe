@@ -1,0 +1,33 @@
+{
+  "name": "heterobench-parallelize-particle",
+  "sources": [
+    "benchmarks/heterobench-parallelize-particle/host.cpp",
+    "benchmarks/heterobench-parallelize-particle/reference/compute_forces.cpp",
+    "benchmarks/heterobench-parallelize-particle/reference/grid.cpp",
+    "benchmarks/heterobench-parallelize-particle/reference/move_particles.cpp"
+  ],
+  "candidate_sources": [
+    "benchmarks/heterobench-parallelize-particle/host.cpp"
+  ],
+  "original_kernel": "benchmarks/heterobench-parallelize-particle/reference.cpp",
+  "original_top": "suite_parallelize_particle",
+  "include_dirs": [
+    "benchmarks/heterobench-parallelize-particle",
+    "benchmarks/heterobench-parallelize-particle/reference/include"
+  ],
+  "defines": [
+    "NPARTICLES=16",
+    "NSTEPS=2",
+    "SAVEFREQ=1"
+  ],
+  "force_includes": [
+    "stdint.h"
+  ],
+  "language": "c++",
+  "compiler": "g++",
+  "std": "c++14",
+  "abs_tol": 1e-09,
+  "rel_tol": 1e-09,
+  "output_artifact": "outputs.txt",
+  "partition_mode": "application"
+}

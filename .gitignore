@@ -1,0 +1,32 @@
+# Local-only archives and environments
+.local-archive/
+.public-staging/
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+.DS_Store
+__pycache__/
+*.py[cod]
+.pytest_cache/
+# New runs and pipeline staging; frozen published results live in artifacts/
+code/runs/
+code/runs_full/
+code/runs_revision/
+code/.sharpe_work/
+code/output/
+code/work_*/
+code/data/sharpe_run/*
+!code/data/sharpe_run/.gitkeep
+code/target_hw_kernel.cpp
+code/target_sw_host.cpp
+code/kernel_ready_for_dse.*
+code/partition_metrics.json
+code/typedefs.h
+code/*.stage_backup
+code/stage_timing.jsonl
+*.log
+*.o
+*.so
+*.dylib

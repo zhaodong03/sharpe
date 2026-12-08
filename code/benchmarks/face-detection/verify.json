@@ -1,0 +1,38 @@
+{
+  "name": "face-detection",
+  "partition_mode": "application",
+  "sources": [
+    "benchmarks/face-detection/src/host/face_detect_host.cpp",
+    "benchmarks/face-detection/src/host/utils.cpp",
+    "benchmarks/face-detection/src/host/check_result.cpp",
+    "benchmarks/face-detection/src/host/image.cpp"
+  ],
+  "original_kernel": "benchmarks/face-detection/src/sw/face_detect_sw.cpp",
+  "original_top": "face_detect_sw",
+  "include_dirs": [
+    "benchmarks/face-detection/src/host",
+    "benchmarks/face-detection/src/sw"
+  ],
+  "defines": [
+    "SW"
+  ],
+  "force_includes": [
+    "iostream"
+  ],
+  "cxxflags": [
+    "-Wno-c++11-narrowing"
+  ],
+  "run_args": [
+    "-o",
+    "output.pgm"
+  ],
+  "output_artifact": "outputs.txt",
+  "compiler": "g++",
+  "std": "c++14",
+  "candidate_sources": [
+    "benchmarks/face-detection/src/host/face_detect_host.cpp",
+    "benchmarks/face-detection/src/host/utils.cpp",
+    "benchmarks/face-detection/src/host/check_result.cpp",
+    "benchmarks/face-detection/src/host/image.cpp"
+  ]
+}

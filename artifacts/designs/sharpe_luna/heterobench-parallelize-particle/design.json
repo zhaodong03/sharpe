@@ -1,0 +1,37 @@
+{
+  "kernel": "particle_simulation_hw",
+  "partition_mode": "application",
+  "selected_design": {
+    "step": 2,
+    "design": {
+      "__PARA__L0": "1",
+      "__PARA__L1": "8",
+      "__PARA__L2": "1"
+    },
+    "result": {
+      "cycles": "70101 (0%)",
+      "latency_source": "rtl_cosim_total_cycles",
+      "lut utilization": "0 (0%)",
+      "FF utilization": "12173 (0%)",
+      "BRAM utilization": "0 (0%)",
+      "DSP utilization": "0 (0%)",
+      "URAM utilization": "0 (0%)",
+      "states": "512",
+      "frequency (MHz)": "100.0",
+      "estimated area": "34488.0",
+      "registers": "348",
+      "static control steps": "440",
+      "rtl executions": "3",
+      "rtl avg cycles": "23367"
+    }
+  },
+  "verification": {
+    "status": "pass",
+    "detail": "Numeric equivalence passed with abs_tol=1e-09 rel_tol=1e-09; checked 288 values."
+  },
+  "files": {
+    "particle_simulation_hw.cpp": "21aee481707504ad2f03b5d8854b3df4574f4e97c920de75b392f9ad5c0a17b5",
+    "sw_host.cpp": "1a6caa4698042c04bc8e923901e8cce69a7c988bc4b8701f9a99fac5a148c435",
+    "typedefs.h": "565cb488d36f932719f7e4bcce413a873e9c5d53e2f571e857171d047a3500ed"
+  }
+}

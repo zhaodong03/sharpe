@@ -1,0 +1,57 @@
+{
+  "3d-rendering": {
+    "rasterization2": {
+      "max_min": "5 * sizeof(bit8)",
+      "max_index": "1 * sizeof(int)",
+      "fragment": "500 * sizeof(CandidatePixel)"
+    }
+  },
+  "digit-recognition": {
+    "update_knn": {
+      "train_inst": "DIGIT_WIDTH * sizeof(DigitType)",
+      "test_inst": "DIGIT_WIDTH * sizeof(DigitType)"
+    }
+  },
+  "spam-filter": {
+    "updateParameter": {}
+  },
+  "face-detection": {
+    "processImage": {
+      "AllCandidates_x": "RESULT_SIZE * sizeof(int)",
+      "AllCandidates_y": "RESULT_SIZE * sizeof(int)",
+      "AllCandidates_w": "RESULT_SIZE * sizeof(int)",
+      "AllCandidates_h": "RESULT_SIZE * sizeof(int)",
+      "AllCandidates_size": "sizeof(int)"
+    }
+  },
+  "optical-flow": {
+    "tensor_weight_x": {}
+  },
+  "heterobench-canny-edge-detection": {
+    "gradient_intensity_direction": {
+      "inImage": "height * width * sizeof(uint8_t)",
+      "intensity": "height * width * sizeof(double)",
+      "direction": "height * width * sizeof(uint8_t)"
+    }
+  },
+  "heterobench-convolutional-neural-network": {
+    "conv2d": {
+      "conv2d_input": "input_h * input_w * sizeof(double)",
+      "conv2d_kernel": "kernel_h * kernel_w * sizeof(double)",
+      "input_padded": "(input_h + 2 * padding) * (input_w + 2 * padding) * sizeof(double)",
+      "conv2d_output": "((input_h + 2 * padding - kernel_h) / stride + 1) * ((input_w + 2 * padding - kernel_w) / stride + 1) * sizeof(double)"
+    }
+  },
+  "heterobench-one-head-attention": {
+    "matmul": {
+      "matmul_x": "batch_size * input_h * input_w * sizeof(double)",
+      "matmul_y": "batch_size * input_w * output_w * sizeof(double)",
+      "matmul_output": "batch_size * input_h * output_w * sizeof(double)"
+    }
+  },
+  "heterobench-parallelize-particle": {
+    "compute_forces_static": {
+      "particles": "n * sizeof(particle_t)"
+    }
+  }
+}

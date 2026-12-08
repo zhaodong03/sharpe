@@ -1,0 +1,38 @@
+{
+  "kernel": "attention_hw",
+  "partition_mode": "application",
+  "selected_design": {
+    "step": 2,
+    "design": {
+      "__PARA__L0": "1",
+      "__PARA__L1": "1",
+      "__PARA__L2": "4",
+      "__PARA__L3": "1"
+    },
+    "result": {
+      "cycles": "122094 (0%)",
+      "latency_source": "rtl_cosim_total_cycles",
+      "lut utilization": "0 (0%)",
+      "FF utilization": "22780 (0%)",
+      "BRAM utilization": "0 (0%)",
+      "DSP utilization": "0 (0%)",
+      "URAM utilization": "0 (0%)",
+      "states": "5841",
+      "frequency (MHz)": "100.0",
+      "estimated area": "31558.183333333334",
+      "registers": "364",
+      "static control steps": "5329",
+      "rtl executions": "3",
+      "rtl avg cycles": "40698"
+    }
+  },
+  "verification": {
+    "status": "pass",
+    "detail": "Numeric equivalence passed with abs_tol=1e-09 rel_tol=1e-09; checked 768 values."
+  },
+  "files": {
+    "attention_hw.cpp": "7641b40a66b5ee87da4c1630909f7d72fbd5e64f00e506bb4326c63b7a595e5f",
+    "sw_host.cpp": "96de0349179dbd7cd90adcc40b3638cda04514c94206ce17a708c2e043b25e95",
+    "typedefs.h": "d536ab9992a360ac651ee7f1ef59f2c1e5f834c832776529cc1015fe01c206f9"
+  }
+}

@@ -1,0 +1,1539 @@
+[
+  {
+    "model": "sol",
+    "benchmark": "3d-rendering",
+    "configuration": {
+      "benchmark": "3d-rendering",
+      "configuration": "sol_cosim",
+      "started_utc": "2026-11-20T04:27:53.252111+00:00",
+      "mapper_model": "gpt-6-sol",
+      "dse_model": "gpt-6-sol",
+      "reasoning_effort": "medium",
+      "hls_workers": 1,
+      "docker_image": "agostini01/soda",
+      "hls_point_budget_per_attempt": 4,
+      "hls_timeout_seconds": 600.0,
+      "input_sha256": "c2681dad40d312af175a6bca1ae5cdcb52658596d2ce2292a3fda16e4d8f5f8a",
+      "ended_utc": "2026-11-20T04:35:41.014695+00:00",
+      "seconds": 467.7,
+      "exit_code": 0
+    },
+    "result": {
+      "benchmark": "3d-rendering",
+      "exit_code": 0,
+      "seconds": 467.7,
+      "mapper_calls": 2,
+      "fallback_rounds": 0,
+      "repairs": "-",
+      "api_calls": 2,
+      "api_failed": 0,
+      "input_tokens": 9686,
+      "cached_tokens": 0,
+      "output_tokens": 6744,
+      "reasoning_tokens": 2263,
+      "usd_estimate": 0.0868,
+      "kernel": "rendering_hw",
+      "final_verification": "pass",
+      "best_pragmas": "default",
+      "cycles": "3193895",
+      "latency_source": "rtl_cosim_total_cycles",
+      "rtl executions": "1",
+      "rtl avg cycles": "3193895",
+      "static control steps": "62",
+      "states": "60",
+      "FF utilization": "5460",
+      "DSP utilization": "66",
+      "frequency (MHz)": "100.89595603918156",
+      "estimated area": "12187.0",
+      "registers": "208",
+      "dse_points": [
+        {
+          "status": "success",
+          "cycles": "3193895",
+          "pragmas": {}
+        },
+        {
+          "status": "success",
+          "cycles": "5707660",
+          "pragmas": {
+            "__PARA__L0": "2"
+          }
+        },
+        {
+          "status": "success",
+          "cycles": "5704047",
+          "pragmas": {
+            "__PARA__L0": "4"
+          }
+        },
+        {
+          "status": "success",
+          "cycles": "5702236",
+          "pragmas": {
+            "__PARA__L0": "8"
+          }
+        }
+      ],
+      "default_cycles": "3193895"
+    }
+  },
+  {
+    "model": "sol",
+    "benchmark": "digit-recognition",
+    "configuration": {
+      "benchmark": "digit-recognition",
+      "configuration": "sol_cosim",
+      "started_utc": "2026-11-21T03:43:23.962265+00:00",
+      "mapper_model": "gpt-6-sol",
+      "dse_model": "gpt-6-sol",
+      "reasoning_effort": "medium",
+      "hls_workers": 1,
+      "docker_image": "agostini01/soda",
+      "hls_point_budget_per_attempt": 4,
+      "hls_timeout_seconds": 600.0,
+      "input_sha256": "7327973b678efc91f8186320ea8509c60e6a2ea8bb7f6d07b545ac4d70d8593d",
+      "ended_utc": "2026-11-21T12:11:53.169103+00:00",
+      "seconds": 30509.2,
+      "exit_code": 0
+    },
+    "result": {
+      "benchmark": "digit-recognition",
+      "exit_code": 0,
+      "seconds": 30509.2,
+      "mapper_calls": 2,
+      "fallback_rounds": 0,
+      "repairs": "-",
+      "api_calls": 2,
+      "api_failed": 0,
+      "input_tokens": 6255,
+      "cached_tokens": 0,
+      "output_tokens": 3679,
+      "reasoning_tokens": 1627,
+      "usd_estimate": 0.0493,
+      "kernel": "digitrec_kernel",
+      "final_verification": "pass",
+      "best_pragmas": {
+        "__PARA__L0": "2"
+      },
+      "cycles": "252252238",
+      "latency_source": "rtl_cosim_total_cycles",
+      "rtl executions": "1",
+      "rtl avg cycles": "252252238",
+      "static control steps": "63",
+      "states": "63",
+      "FF utilization": "6501",
+      "DSP utilization": "4",
+      "frequency (MHz)": "100.04802302103562",
+      "estimated area": "14661.0",
+      "registers": "167",
+      "dse_points": [
+        {
+          "status": "success",
+          "cycles": "252253238",
+          "pragmas": {}
+        },
+        {
+          "status": "success",
+          "cycles": "252252238",
+          "pragmas": {
+            "__PARA__L0": "2"
+          }
+        },
+        {
+          "status": "success",
+          "cycles": "288251738",
+          "pragmas": {
+            "__PARA__L0": "4"
+          }
+        },
+        {
+          "status": "failed",
+          "cycles": "",
+          "pragmas": {
+            "__PARA__L0": "8"
+          }
+        }
+      ],
+      "default_cycles": "252253238"
+    }
+  },
+  {
+    "model": "sol",
+    "benchmark": "spam-filter",
+    "configuration": {
+      "benchmark": "spam-filter",
+      "configuration": "sol_cosim",
+      "started_utc": "2026-11-21T12:11:53.921325+00:00",
+      "mapper_model": "gpt-6-sol",
+      "dse_model": "gpt-6-sol",
+      "reasoning_effort": "medium",
+      "hls_workers": 1,
+      "docker_image": "agostini01/soda",
+      "hls_point_budget_per_attempt": 4,
+      "hls_timeout_seconds": 600.0,
+      "input_sha256": "4aa012123f2f909ee6b1f46dc8ff5b4ea242db897ce09ffe10ebba59f3d8d655",
+      "ended_utc": "2026-11-21T12:19:06.462166+00:00",
+      "seconds": 432.5,
+      "exit_code": 0
+    },
+    "result": {
+      "benchmark": "spam-filter",
+      "exit_code": 0,
+      "seconds": 432.5,
+      "mapper_calls": 4,
+      "fallback_rounds": 2,
+      "repairs": "frontend_error:repaired",
+      "api_calls": 5,
+      "api_failed": 0,
+      "input_tokens": 18584,
+      "cached_tokens": 0,
+      "output_tokens": 8949,
+      "reasoning_tokens": 5837,
+      "usd_estimate": 0.1267,
+      "kernel": "applyGradientUpdate",
+      "final_verification": "pass",
+      "best_pragmas": {
+        "__PARA__L0": "8"
+      },
+      "cycles": "178208",
+      "latency_source": "rtl_cosim_total_cycles",
+      "rtl executions": "16",
+      "rtl avg cycles": "11138",
+      "static control steps": "46",
+      "states": "44",
+      "FF utilization": "1762",
+      "DSP utilization": "0",
+      "frequency (MHz)": "101.66236249708466",
+      "estimated area": "6246.0",
+      "registers": "38",
+      "dse_points": [
+        {
+          "status": "failed",
+          "cycles": "",
+          "pragmas": {}
+        },
+        {
+          "status": "failed",
+          "cycles": "",
+          "pragmas": {
+            "__PARA__L0": "2"
+          }
+        },
+        {
+          "status": "failed",
+          "cycles": "",
+          "pragmas": {
+            "__PARA__L0": "4"
+          }
+        },
+        {
+          "status": "failed",
+          "cycles": "",
+          "pragmas": {
+            "__PARA__L0": "8"
+          }
+        },
+        {
+          "status": "failed",
+          "cycles": "",
+          "pragmas": {}
+        },
+        {
+          "status": "success",
+          "cycles": "196640",
+          "pragmas": {
+            "__PARA__L0": "2"
+          }
+        },
+        {
+          "status": "failed",
+          "cycles": "",
+          "pragmas": {
+            "__PARA__L0": "4"
+          }
+        },
+        {
+          "status": "success",
+          "cycles": "178208",
+          "pragmas": {
+            "__PARA__L0": "8"
+          }
+        }
+      ],
+      "default_cycles": ""
+    }
+  },
+  {
+    "model": "sol",
+    "benchmark": "face-detection",
+    "configuration": {
+      "benchmark": "face-detection",
+      "configuration": "sol_cosim",
+      "started_utc": "2026-11-20T04:35:41.745327+00:00",
+      "mapper_model": "gpt-6-sol",
+      "dse_model": "gpt-6-sol",
+      "reasoning_effort": "medium",
+      "hls_workers": 1,
+      "docker_image": "agostini01/soda",
+      "hls_point_budget_per_attempt": 4,
+      "hls_timeout_seconds": 600.0,
+      "input_sha256": "9a284e634325ffaa9ab5a29bd259991c390fab6b32f1e6c52f36923bf921e05a",
+      "ended_utc": "2026-11-20T04:53:23.797066+00:00",
+      "seconds": 1062.0,
+      "exit_code": 0
+    },
+    "result": {
+      "benchmark": "face-detection",
+      "exit_code": 0,
+      "seconds": 1062.0,
+      "mapper_calls": 3,
+      "fallback_rounds": 0,
+      "repairs": "-",
+      "api_calls": 3,
+      "api_failed": 0,
+      "input_tokens": 16356,
+      "cached_tokens": 0,
+      "output_tokens": 14229,
+      "reasoning_tokens": 5354,
+      "usd_estimate": 0.175,
+      "kernel": "face_detect_pyramid",
+      "final_verification": "pass",
+      "best_pragmas": "default",
+      "cycles": "35054729",
+      "latency_source": "rtl_cosim_total_cycles",
+      "rtl executions": "1",
+      "rtl avg cycles": "35054729",
+      "static control steps": "135",
+      "states": "146",
+      "FF utilization": "10180",
+      "DSP utilization": "36",
+      "frequency (MHz)": "100.0",
+      "estimated area": "34973.0",
+      "registers": "274",
+      "dse_points": [
+        {
+          "status": "success",
+          "cycles": "35054729",
+          "pragmas": {}
+        },
+        {
+          "status": "success",
+          "cycles": "35502628",
+          "pragmas": {
+            "__PARA__L0": "2"
+          }
+        },
+        {
+          "status": "success",
+          "cycles": "35652180",
+          "pragmas": {
+            "__PARA__L0": "4"
+          }
+        },
+        {
+          "status": "success",
+          "cycles": "35942348",
+          "pragmas": {
+            "__PARA__L0": "8"
+          }
+        }
+      ],
+      "default_cycles": "35054729"
+    }
+  },
+  {
+    "model": "sol",
+    "benchmark": "optical-flow",
+    "configuration": {
+      "benchmark": "optical-flow",
+      "configuration": "sol_cosim",
+      "started_utc": "2026-11-20T04:53:24.487554+00:00",
+      "mapper_model": "gpt-6-sol",
+      "dse_model": "gpt-6-sol",
+      "reasoning_effort": "medium",
+      "hls_workers": 1,
+      "docker_image": "agostini01/soda",
+      "hls_point_budget_per_attempt": 4,
+      "hls_timeout_seconds": 600.0,
+      "input_sha256": "5d13d1b5bd20cab3116b1999df4dbf3cdd1733ffee994cb57afb4e7cce62ce93",
+      "ended_utc": "2026-11-20T11:30:59.228168+00:00",
+      "seconds": 23854.7,
+      "exit_code": 0
+    },
+    "result": {
+      "benchmark": "optical-flow",
+      "exit_code": 0,
+      "seconds": 23854.7,
+      "mapper_calls": 3,
+      "fallback_rounds": 1,
+      "repairs": "frontend_error:repaired;frontend_error:verification_failed;frontend_error:repaired",
+      "api_calls": 6,
+      "api_failed": 0,
+      "input_tokens": 40399,
+      "cached_tokens": 0,
+      "output_tokens": 18910,
+      "reasoning_tokens": 6796,
+      "usd_estimate": 0.2699,
+      "kernel": "gradient_xy_calc",
+      "final_verification": "pass",
+      "best_pragmas": "default",
+      "cycles": "33526972",
+      "latency_source": "rtl_cosim_total_cycles",
+      "rtl executions": "1",
+      "rtl avg cycles": "33526972",
+      "static control steps": "52",
+      "states": "52",
+      "FF utilization": "3016",
+      "DSP utilization": "0",
+      "frequency (MHz)": "100.0",
+      "estimated area": "10584.0",
+      "registers": "68",
+      "dse_points": [
+        {
+          "status": "failed",
+          "cycles": "",
+          "pragmas": {}
+        },
+        {
+          "status": "failed",
+          "cycles": "",
+          "pragmas": {}
+        },
+        {
+          "status": "failed",
+          "cycles": "",
+          "pragmas": {
+            "__PARA__L0": "2"
+          }
+        },
+        {
+          "status": "failed",
+          "cycles": "",
+          "pragmas": {
+            "__PARA__L0": "4"
+          }
+        },
+        {
+          "status": "failed",
+          "cycles": "",
+          "pragmas": {
+            "__PARA__L0": "8"
+          }
+        },
+        {
+          "status": "failed",
+          "cycles": "",
+          "pragmas": {}
+        },
+        {
+          "status": "failed",
+          "cycles": "",
+          "pragmas": {
+            "__PARA__L0": "2"
+          }
+        },
+        {
+          "status": "failed",
+          "cycles": "",
+          "pragmas": {
+            "__PARA__L0": "4"
+          }
+        },
+        {
+          "status": "failed",
+          "cycles": "",
+          "pragmas": {
+            "__PARA__L0": "8"
+          }
+        },
+        {
+          "status": "failed",
+          "cycles": "",
+          "pragmas": {}
+        },
+        {
+          "status": "failed",
+          "cycles": "",
+          "pragmas": {
+            "__PARA__L0": "2"
+          }
+        },
+        {
+          "status": "failed",
+          "cycles": "",
+          "pragmas": {
+            "__PARA__L0": "4"
+          }
+        },
+        {
+          "status": "failed",
+          "cycles": "",
+          "pragmas": {
+            "__PARA__L0": "8"
+          }
+        },
+        {
+          "status": "success",
+          "cycles": "33526972",
+          "pragmas": {}
+        },
+        {
+          "status": "success",
+          "cycles": "33747292",
+          "pragmas": {
+            "__PARA__L0": "2"
+          }
+        },
+        {
+          "status": "success",
+          "cycles": "33857234",
+          "pragmas": {
+            "__PARA__L0": "4"
+          }
+        },
+        {
+          "status": "success",
+          "cycles": "33912204",
+          "pragmas": {
+            "__PARA__L0": "8"
+          }
+        }
+      ],
+      "default_cycles": "33526972"
+    }
+  },
+  {
+    "model": "sol",
+    "benchmark": "heterobench-canny-edge-detection",
+    "configuration": {
+      "benchmark": "heterobench-canny-edge-detection",
+      "configuration": "sol_cosim",
+      "started_utc": "2026-11-20T11:31:00.344422+00:00",
+      "mapper_model": "gpt-6-sol",
+      "dse_model": "gpt-6-sol",
+      "reasoning_effort": "medium",
+      "hls_workers": 1,
+      "docker_image": "agostini01/soda",
+      "hls_point_budget_per_attempt": 4,
+      "hls_timeout_seconds": 600.0,
+      "input_sha256": "1406c1a3bb43fa889dbb33883de15313eca18a961c4c3e1110a1d9b856c5f58e",
+      "ended_utc": "2026-11-20T11:40:14.177380+00:00",
+      "seconds": 553.8,
+      "exit_code": 0
+    },
+    "result": {
+      "benchmark": "heterobench-canny-edge-detection",
+      "exit_code": 0,
+      "seconds": 553.8,
+      "mapper_calls": 3,
+      "fallback_rounds": 0,
+      "repairs": "unsupported_intrinsic:repaired",
+      "api_calls": 5,
+      "api_failed": 0,
+      "input_tokens": 23629,
+      "cached_tokens": 0,
+      "output_tokens": 12443,
+      "reasoning_tokens": 5339,
+      "usd_estimate": 0.1717,
+      "kernel": "canny_pipeline_inplace",
+      "final_verification": "pass",
+      "best_pragmas": "default",
+      "cycles": "121779",
+      "latency_source": "rtl_cosim_total_cycles",
+      "rtl executions": "3",
+      "rtl avg cycles": "40593",
+      "static control steps": "247",
+      "states": "245",
+      "FF utilization": "8071",
+      "DSP utilization": "0",
+      "frequency (MHz)": "100.04802298099703",
+      "estimated area": "27294.0",
+      "registers": "176",
+      "dse_points": [
+        {
+          "status": "failed",
+          "cycles": "",
+          "pragmas": {}
+        },
+        {
+          "status": "success",
+          "cycles": "121779",
+          "pragmas": {}
+        },
+        {
+          "status": "success",
+          "cycles": "122847",
+          "pragmas": {
+            "__PARA__L1": "8"
+          }
+        },
+        {
+          "status": "success",
+          "cycles": "123945",
+          "pragmas": {
+            "__PARA__L1": "4"
+          }
+        },
+        {
+          "status": "success",
+          "cycles": "123900",
+          "pragmas": {
+            "__PARA__L1": "2"
+          }
+        }
+      ],
+      "default_cycles": "121779"
+    }
+  },
+  {
+    "model": "sol",
+    "benchmark": "heterobench-convolutional-neural-network",
+    "configuration": {
+      "benchmark": "heterobench-convolutional-neural-network",
+      "configuration": "sol_cosim",
+      "started_utc": "2026-11-20T11:40:14.930634+00:00",
+      "mapper_model": "gpt-6-sol",
+      "dse_model": "gpt-6-sol",
+      "reasoning_effort": "medium",
+      "hls_workers": 1,
+      "docker_image": "agostini01/soda",
+      "hls_point_budget_per_attempt": 4,
+      "hls_timeout_seconds": 600.0,
+      "input_sha256": "ddde03aae6bb71c1991dddf5e4fcd19b2ee9a560e96b39ee9947e5a54d12fea6",
+      "ended_utc": "2026-11-20T11:45:48.283499+00:00",
+      "seconds": 333.3,
+      "exit_code": 0
+    },
+    "result": {
+      "benchmark": "heterobench-convolutional-neural-network",
+      "exit_code": 0,
+      "seconds": 333.3,
+      "mapper_calls": 3,
+      "fallback_rounds": 0,
+      "repairs": "-",
+      "api_calls": 4,
+      "api_failed": 0,
+      "input_tokens": 20467,
+      "cached_tokens": 0,
+      "output_tokens": 9373,
+      "reasoning_tokens": 4481,
+      "usd_estimate": 0.1347,
+      "kernel": "conv_relu_pool",
+      "final_verification": "pass",
+      "best_pragmas": {
+        "__PARA__L2": "8"
+      },
+      "cycles": "45138",
+      "latency_source": "rtl_cosim_total_cycles",
+      "rtl executions": "3",
+      "rtl avg cycles": "15046",
+      "static control steps": "458",
+      "states": "457",
+      "FF utilization": "18284",
+      "DSP utilization": "0",
+      "frequency (MHz)": "100.04802293094868",
+      "estimated area": "26298.0",
+      "registers": "307",
+      "dse_points": [
+        {
+          "status": "success",
+          "cycles": "51228",
+          "pragmas": {}
+        },
+        {
+          "status": "success",
+          "cycles": "45138",
+          "pragmas": {
+            "__PARA__L2": "8"
+          }
+        },
+        {
+          "status": "success",
+          "cycles": "46008",
+          "pragmas": {
+            "__PARA__L2": "4"
+          }
+        },
+        {
+          "status": "success",
+          "cycles": "47748",
+          "pragmas": {
+            "__PARA__L2": "2"
+          }
+        }
+      ],
+      "default_cycles": "51228"
+    }
+  },
+  {
+    "model": "sol",
+    "benchmark": "heterobench-one-head-attention",
+    "configuration": {
+      "benchmark": "heterobench-one-head-attention",
+      "configuration": "sol_cosim",
+      "started_utc": "2026-11-20T11:45:48.962323+00:00",
+      "mapper_model": "gpt-6-sol",
+      "dse_model": "gpt-6-sol",
+      "reasoning_effort": "medium",
+      "hls_workers": 1,
+      "docker_image": "agostini01/soda",
+      "hls_point_budget_per_attempt": 4,
+      "hls_timeout_seconds": 600.0,
+      "input_sha256": "31b714957f7d50c3206ef3076f3522044b020d2db2021918cda722e5854418bf",
+      "ended_utc": "2026-11-20T12:52:31.489781+00:00",
+      "seconds": 4002.5,
+      "exit_code": 0
+    },
+    "result": {
+      "benchmark": "heterobench-one-head-attention",
+      "exit_code": 0,
+      "seconds": 4002.5,
+      "mapper_calls": 3,
+      "fallback_rounds": 0,
+      "repairs": "unsupported_intrinsic:repaired",
+      "api_calls": 5,
+      "api_failed": 0,
+      "input_tokens": 24823,
+      "cached_tokens": 0,
+      "output_tokens": 10941,
+      "reasoning_tokens": 4832,
+      "usd_estimate": 0.1591,
+      "kernel": "attention_inplace_kernel",
+      "final_verification": "pass",
+      "best_pragmas": "default",
+      "cycles": "85659",
+      "latency_source": "rtl_cosim_total_cycles",
+      "rtl executions": "3",
+      "rtl avg cycles": "28553",
+      "static control steps": "16373",
+      "states": "16637",
+      "FF utilization": "30078",
+      "DSP utilization": "0",
+      "frequency (MHz)": "100.0",
+      "estimated area": "",
+      "registers": "543",
+      "dse_points": [
+        {
+          "status": "failed",
+          "cycles": "",
+          "pragmas": {}
+        },
+        {
+          "status": "success",
+          "cycles": "85659",
+          "pragmas": {}
+        },
+        {
+          "status": "success",
+          "cycles": "85659",
+          "pragmas": {
+            "__PARA__L1": "8"
+          }
+        },
+        {
+          "status": "success",
+          "cycles": "85659",
+          "pragmas": {
+            "__PARA__L9": "8"
+          }
+        },
+        {
+          "status": "success",
+          "cycles": "85659",
+          "pragmas": {
+            "__PARA__L1": "4"
+          }
+        }
+      ],
+      "default_cycles": "85659"
+    }
+  },
+  {
+    "model": "sol",
+    "benchmark": "heterobench-parallelize-particle",
+    "configuration": {
+      "benchmark": "heterobench-parallelize-particle",
+      "configuration": "sol_cosim",
+      "started_utc": "2026-11-20T12:52:32.170449+00:00",
+      "mapper_model": "gpt-6-sol",
+      "dse_model": "gpt-6-sol",
+      "reasoning_effort": "medium",
+      "hls_workers": 1,
+      "docker_image": "agostini01/soda",
+      "hls_point_budget_per_attempt": 4,
+      "hls_timeout_seconds": 600.0,
+      "input_sha256": "93d0023e6185f52af9a45416c458fbd514d531f8df62ff244c9f059b42b9b64a",
+      "ended_utc": "2026-11-20T12:58:03.770520+00:00",
+      "seconds": 331.6,
+      "exit_code": 0
+    },
+    "result": {
+      "benchmark": "heterobench-parallelize-particle",
+      "exit_code": 0,
+      "seconds": 331.6,
+      "mapper_calls": 2,
+      "fallback_rounds": 0,
+      "repairs": "unsupported_intrinsic:repaired",
+      "api_calls": 3,
+      "api_failed": 0,
+      "input_tokens": 12855,
+      "cached_tokens": 0,
+      "output_tokens": 7378,
+      "reasoning_tokens": 2591,
+      "usd_estimate": 0.0995,
+      "kernel": "particle_simulation_kernel",
+      "final_verification": "pass",
+      "best_pragmas": {
+        "__PARA__L0": "8"
+      },
+      "cycles": "81963",
+      "latency_source": "rtl_cosim_total_cycles",
+      "rtl executions": "3",
+      "rtl avg cycles": "27321",
+      "static control steps": "555",
+      "states": "641",
+      "FF utilization": "10985",
+      "DSP utilization": "0",
+      "frequency (MHz)": "100.0",
+      "estimated area": "29551.166666666668",
+      "registers": "257",
+      "dse_points": [
+        {
+          "status": "failed",
+          "cycles": "",
+          "pragmas": {}
+        },
+        {
+          "status": "success",
+          "cycles": "82089",
+          "pragmas": {}
+        },
+        {
+          "status": "success",
+          "cycles": "82017",
+          "pragmas": {
+            "__PARA__L0": "2"
+          }
+        },
+        {
+          "status": "success",
+          "cycles": "81981",
+          "pragmas": {
+            "__PARA__L0": "4"
+          }
+        },
+        {
+          "status": "success",
+          "cycles": "81963",
+          "pragmas": {
+            "__PARA__L0": "8"
+          }
+        }
+      ],
+      "default_cycles": "82089"
+    }
+  },
+  {
+    "model": "luna",
+    "benchmark": "3d-rendering",
+    "configuration": {
+      "benchmark": "3d-rendering",
+      "configuration": "sol_cosim",
+      "started_utc": "2026-11-21T20:43:07.380188+00:00",
+      "mapper_model": "gpt-6-luna",
+      "dse_model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "hls_workers": 1,
+      "docker_image": "agostini01/soda",
+      "hls_point_budget_per_attempt": 4,
+      "hls_timeout_seconds": 600.0,
+      "input_sha256": "c2681dad40d312af175a6bca1ae5cdcb52658596d2ce2292a3fda16e4d8f5f8a",
+      "ended_utc": "2026-11-21T20:51:32.959268+00:00",
+      "seconds": 505.6,
+      "exit_code": 0
+    },
+    "result": {
+      "benchmark": "3d-rendering",
+      "exit_code": 0,
+      "seconds": 505.6,
+      "mapper_calls": 2,
+      "fallback_rounds": 0,
+      "repairs": "-",
+      "api_calls": 2,
+      "api_failed": 0,
+      "input_tokens": 9686,
+      "cached_tokens": 0,
+      "output_tokens": 11690,
+      "reasoning_tokens": 7020,
+      "usd_estimate": 0.0068,
+      "kernel": "rendering_hw",
+      "final_verification": "pass",
+      "best_pragmas": "default",
+      "cycles": "3193895",
+      "latency_source": "rtl_cosim_total_cycles",
+      "rtl executions": "1",
+      "rtl avg cycles": "3193895",
+      "static control steps": "62",
+      "states": "60",
+      "FF utilization": "5460",
+      "DSP utilization": "66",
+      "frequency (MHz)": "100.89595603918156",
+      "estimated area": "12187.0",
+      "registers": "208",
+      "dse_points": [
+        {
+          "status": "success",
+          "cycles": "3193895",
+          "pragmas": {}
+        },
+        {
+          "status": "success",
+          "cycles": "5707660",
+          "pragmas": {
+            "__PARA__L0": "2"
+          }
+        },
+        {
+          "status": "success",
+          "cycles": "5704047",
+          "pragmas": {
+            "__PARA__L0": "4"
+          }
+        },
+        {
+          "status": "success",
+          "cycles": "5702236",
+          "pragmas": {
+            "__PARA__L0": "8"
+          }
+        }
+      ],
+      "default_cycles": "3193895"
+    }
+  },
+  {
+    "model": "luna",
+    "benchmark": "digit-recognition",
+    "configuration": {
+      "benchmark": "digit-recognition",
+      "configuration": "sol_cosim",
+      "started_utc": "2026-11-21T20:51:33.666732+00:00",
+      "mapper_model": "gpt-6-luna",
+      "dse_model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "hls_workers": 1,
+      "docker_image": "agostini01/soda",
+      "hls_point_budget_per_attempt": 4,
+      "hls_timeout_seconds": 600.0,
+      "input_sha256": "7327973b678efc91f8186320ea8509c60e6a2ea8bb7f6d07b545ac4d70d8593d",
+      "ended_utc": "2026-11-22T06:24:00.761930+00:00",
+      "seconds": 34347.1,
+      "exit_code": 0
+    },
+    "result": {
+      "benchmark": "digit-recognition",
+      "exit_code": 0,
+      "seconds": 34347.1,
+      "mapper_calls": 2,
+      "fallback_rounds": 0,
+      "repairs": "-",
+      "api_calls": 2,
+      "api_failed": 0,
+      "input_tokens": 6255,
+      "cached_tokens": 0,
+      "output_tokens": 5951,
+      "reasoning_tokens": 3715,
+      "usd_estimate": 0.0036,
+      "kernel": "digitrec_kernel",
+      "final_verification": "pass",
+      "best_pragmas": {
+        "__PARA__L0": "2"
+      },
+      "cycles": "252252238",
+      "latency_source": "rtl_cosim_total_cycles",
+      "rtl executions": "1",
+      "rtl avg cycles": "252252238",
+      "static control steps": "63",
+      "states": "63",
+      "FF utilization": "6501",
+      "DSP utilization": "4",
+      "frequency (MHz)": "100.04802302103562",
+      "estimated area": "14661.0",
+      "registers": "167",
+      "dse_points": [
+        {
+          "status": "success",
+          "cycles": "252253238",
+          "pragmas": {}
+        },
+        {
+          "status": "success",
+          "cycles": "252252238",
+          "pragmas": {
+            "__PARA__L0": "2"
+          }
+        },
+        {
+          "status": "success",
+          "cycles": "288251738",
+          "pragmas": {
+            "__PARA__L0": "4"
+          }
+        },
+        {
+          "status": "failed",
+          "cycles": "",
+          "pragmas": {
+            "__PARA__L0": "8"
+          }
+        }
+      ],
+      "default_cycles": "252253238"
+    }
+  },
+  {
+    "model": "luna",
+    "benchmark": "spam-filter",
+    "configuration": {
+      "benchmark": "spam-filter",
+      "configuration": "sol_cosim",
+      "started_utc": "2026-11-22T06:24:01.530674+00:00",
+      "mapper_model": "gpt-6-luna",
+      "dse_model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "hls_workers": 1,
+      "docker_image": "agostini01/soda",
+      "hls_point_budget_per_attempt": 4,
+      "hls_timeout_seconds": 600.0,
+      "input_sha256": "4aa012123f2f909ee6b1f46dc8ff5b4ea242db897ce09ffe10ebba59f3d8d655",
+      "ended_utc": "2026-11-22T06:31:58.714087+00:00",
+      "seconds": 477.2,
+      "exit_code": 1
+    },
+    "result": {
+      "benchmark": "spam-filter",
+      "exit_code": 1,
+      "seconds": 477.2,
+      "mapper_calls": 6,
+      "fallback_rounds": 3,
+      "repairs": "unsupported_intrinsic:verification_failed;unsupported_intrinsic:verification_failed;unsupported_intrinsic:verification_failed;unsupported_intrinsic:verification_failed",
+      "api_calls": 10,
+      "api_failed": 0,
+      "input_tokens": 52691,
+      "cached_tokens": 0,
+      "output_tokens": 28053,
+      "reasoning_tokens": 21811,
+      "usd_estimate": 0.0193,
+      "dse_points": [
+        {
+          "status": "failed",
+          "cycles": "",
+          "pragmas": {}
+        },
+        {
+          "status": "failed",
+          "cycles": "",
+          "pragmas": {}
+        },
+        {
+          "status": "failed",
+          "cycles": "",
+          "pragmas": {}
+        },
+        {
+          "status": "failed",
+          "cycles": "",
+          "pragmas": {}
+        }
+      ]
+    }
+  },
+  {
+    "model": "luna",
+    "benchmark": "face-detection",
+    "configuration": {
+      "benchmark": "face-detection",
+      "configuration": "sol_cosim",
+      "started_utc": "2026-11-22T06:31:59.448599+00:00",
+      "mapper_model": "gpt-6-luna",
+      "dse_model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "hls_workers": 1,
+      "docker_image": "agostini01/soda",
+      "hls_point_budget_per_attempt": 4,
+      "hls_timeout_seconds": 600.0,
+      "input_sha256": "9a284e634325ffaa9ab5a29bd259991c390fab6b32f1e6c52f36923bf921e05a",
+      "ended_utc": "2026-11-22T06:39:39.504881+00:00",
+      "seconds": 460.0,
+      "exit_code": 0
+    },
+    "result": {
+      "benchmark": "face-detection",
+      "exit_code": 0,
+      "seconds": 460.0,
+      "mapper_calls": 3,
+      "fallback_rounds": 0,
+      "repairs": "-",
+      "api_calls": 3,
+      "api_failed": 0,
+      "input_tokens": 16269,
+      "cached_tokens": 0,
+      "output_tokens": 16345,
+      "reasoning_tokens": 6389,
+      "usd_estimate": 0.0098,
+      "kernel": "scaleAndIntegral",
+      "final_verification": "pass",
+      "best_pragmas": {
+        "__PARA__L0": "8"
+      },
+      "cycles": "2689211",
+      "latency_source": "rtl_cosim_total_cycles",
+      "rtl executions": "12",
+      "rtl avg cycles": "224100",
+      "static control steps": "99",
+      "states": "99",
+      "FF utilization": "9535",
+      "DSP utilization": "72",
+      "frequency (MHz)": "100.0",
+      "estimated area": "10840.0",
+      "registers": "232",
+      "dse_points": [
+        {
+          "status": "success",
+          "cycles": "3094931",
+          "pragmas": {}
+        },
+        {
+          "status": "success",
+          "cycles": "2863091",
+          "pragmas": {
+            "__PARA__L0": "2"
+          }
+        },
+        {
+          "status": "success",
+          "cycles": "2747171",
+          "pragmas": {
+            "__PARA__L0": "4"
+          }
+        },
+        {
+          "status": "success",
+          "cycles": "2689211",
+          "pragmas": {
+            "__PARA__L0": "8"
+          }
+        }
+      ],
+      "default_cycles": "3094931"
+    }
+  },
+  {
+    "model": "luna",
+    "benchmark": "optical-flow",
+    "configuration": {
+      "benchmark": "optical-flow",
+      "configuration": "sol_cosim",
+      "started_utc": "2026-11-22T06:39:40.168128+00:00",
+      "mapper_model": "gpt-6-luna",
+      "dse_model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "hls_workers": 1,
+      "docker_image": "agostini01/soda",
+      "hls_point_budget_per_attempt": 4,
+      "hls_timeout_seconds": 600.0,
+      "input_sha256": "5d13d1b5bd20cab3116b1999df4dbf3cdd1733ffee994cb57afb4e7cce62ce93",
+      "ended_utc": "2026-11-22T07:46:06.273499+00:00",
+      "seconds": 3986.1,
+      "exit_code": 0
+    },
+    "result": {
+      "benchmark": "optical-flow",
+      "exit_code": 0,
+      "seconds": 3986.1,
+      "mapper_calls": 3,
+      "fallback_rounds": 0,
+      "repairs": "-",
+      "api_calls": 3,
+      "api_failed": 0,
+      "input_tokens": 13706,
+      "cached_tokens": 0,
+      "output_tokens": 18744,
+      "reasoning_tokens": 10360,
+      "usd_estimate": 0.0107,
+      "kernel": "optical_flow_kernel",
+      "final_verification": "pass",
+      "best_pragmas": "default",
+      "cycles": "250958188",
+      "latency_source": "rtl_cosim_total_cycles",
+      "rtl executions": "1",
+      "rtl avg cycles": "250958188",
+      "static control steps": "504",
+      "states": "507",
+      "FF utilization": "25176",
+      "DSP utilization": "0",
+      "frequency (MHz)": "100.0",
+      "estimated area": "",
+      "registers": "593",
+      "dse_points": [
+        {
+          "status": "success",
+          "cycles": "250958188",
+          "pragmas": {}
+        },
+        {
+          "status": "success",
+          "cycles": "251178508",
+          "pragmas": {
+            "__PARA__L0": "2"
+          }
+        },
+        {
+          "status": "success",
+          "cycles": "251068130",
+          "pragmas": {
+            "__PARA__L0": "4"
+          }
+        },
+        {
+          "status": "success",
+          "cycles": "251012942",
+          "pragmas": {
+            "__PARA__L0": "8"
+          }
+        }
+      ],
+      "default_cycles": "250958188"
+    }
+  },
+  {
+    "model": "luna",
+    "benchmark": "heterobench-canny-edge-detection",
+    "configuration": {
+      "benchmark": "heterobench-canny-edge-detection",
+      "configuration": "sol_cosim",
+      "started_utc": "2026-11-22T07:46:07.280419+00:00",
+      "mapper_model": "gpt-6-luna",
+      "dse_model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "hls_workers": 1,
+      "docker_image": "agostini01/soda",
+      "hls_point_budget_per_attempt": 4,
+      "hls_timeout_seconds": 600.0,
+      "input_sha256": "1406c1a3bb43fa889dbb33883de15313eca18a961c4c3e1110a1d9b856c5f58e",
+      "ended_utc": "2026-11-22T07:54:06.517132+00:00",
+      "seconds": 479.2,
+      "exit_code": 0
+    },
+    "result": {
+      "benchmark": "heterobench-canny-edge-detection",
+      "exit_code": 0,
+      "seconds": 479.2,
+      "mapper_calls": 3,
+      "fallback_rounds": 0,
+      "repairs": "unsupported_intrinsic:repaired",
+      "api_calls": 5,
+      "api_failed": 0,
+      "input_tokens": 24982,
+      "cached_tokens": 0,
+      "output_tokens": 18364,
+      "reasoning_tokens": 10414,
+      "usd_estimate": 0.0117,
+      "kernel": "canny_pipeline_hw",
+      "final_verification": "pass",
+      "best_pragmas": {
+        "__PARA__L1": "8"
+      },
+      "cycles": "496161",
+      "latency_source": "rtl_cosim_total_cycles",
+      "rtl executions": "3",
+      "rtl avg cycles": "165387",
+      "static control steps": "774",
+      "states": "796",
+      "FF utilization": "16429",
+      "DSP utilization": "0",
+      "frequency (MHz)": "100.0",
+      "estimated area": "",
+      "registers": "386",
+      "dse_points": [
+        {
+          "status": "failed",
+          "cycles": "",
+          "pragmas": {}
+        },
+        {
+          "status": "success",
+          "cycles": "501279",
+          "pragmas": {}
+        },
+        {
+          "status": "success",
+          "cycles": "501279",
+          "pragmas": {
+            "__PARA__L0": "8"
+          }
+        },
+        {
+          "status": "success",
+          "cycles": "496161",
+          "pragmas": {
+            "__PARA__L1": "8"
+          }
+        },
+        {
+          "status": "success",
+          "cycles": "501279",
+          "pragmas": {
+            "__PARA__L2": "8"
+          }
+        }
+      ],
+      "default_cycles": "501279"
+    }
+  },
+  {
+    "model": "luna",
+    "benchmark": "heterobench-convolutional-neural-network",
+    "configuration": {
+      "benchmark": "heterobench-convolutional-neural-network",
+      "configuration": "sol_cosim",
+      "started_utc": "2026-11-22T07:54:07.178710+00:00",
+      "mapper_model": "gpt-6-luna",
+      "dse_model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "hls_workers": 1,
+      "docker_image": "agostini01/soda",
+      "hls_point_budget_per_attempt": 4,
+      "hls_timeout_seconds": 600.0,
+      "input_sha256": "ddde03aae6bb71c1991dddf5e4fcd19b2ee9a560e96b39ee9947e5a54d12fea6",
+      "ended_utc": "2026-11-22T08:00:19.007948+00:00",
+      "seconds": 371.8,
+      "exit_code": 0
+    },
+    "result": {
+      "benchmark": "heterobench-convolutional-neural-network",
+      "exit_code": 0,
+      "seconds": 371.8,
+      "mapper_calls": 3,
+      "fallback_rounds": 0,
+      "repairs": "-",
+      "api_calls": 3,
+      "api_failed": 0,
+      "input_tokens": 18116,
+      "cached_tokens": 0,
+      "output_tokens": 11081,
+      "reasoning_tokens": 6329,
+      "usd_estimate": 0.0074,
+      "kernel": "cnn_conv_relu_pool_inplace",
+      "final_verification": "pass",
+      "best_pragmas": {
+        "__PARA__L0": "8"
+      },
+      "cycles": "59145",
+      "latency_source": "rtl_cosim_total_cycles",
+      "rtl executions": "3",
+      "rtl avg cycles": "19715",
+      "static control steps": "1149",
+      "states": "1223",
+      "FF utilization": "24720",
+      "DSP utilization": "0",
+      "frequency (MHz)": "100.36532977024945",
+      "estimated area": "38094.0",
+      "registers": "492",
+      "dse_points": [
+        {
+          "status": "success",
+          "cycles": "84915",
+          "pragmas": {}
+        },
+        {
+          "status": "success",
+          "cycles": "82860",
+          "pragmas": {
+            "__PARA__L0": "2"
+          }
+        },
+        {
+          "status": "success",
+          "cycles": "80502",
+          "pragmas": {
+            "__PARA__L0": "4"
+          }
+        },
+        {
+          "status": "success",
+          "cycles": "59145",
+          "pragmas": {
+            "__PARA__L0": "8"
+          }
+        }
+      ],
+      "default_cycles": "84915"
+    }
+  },
+  {
+    "model": "luna",
+    "benchmark": "heterobench-one-head-attention",
+    "configuration": {
+      "benchmark": "heterobench-one-head-attention",
+      "configuration": "sol_cosim",
+      "started_utc": "2026-11-22T08:00:19.691987+00:00",
+      "mapper_model": "gpt-6-luna",
+      "dse_model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "hls_workers": 1,
+      "docker_image": "agostini01/soda",
+      "hls_point_budget_per_attempt": 4,
+      "hls_timeout_seconds": 600.0,
+      "input_sha256": "31b714957f7d50c3206ef3076f3522044b020d2db2021918cda722e5854418bf",
+      "ended_utc": "2026-11-22T08:33:06.398148+00:00",
+      "seconds": 1966.7,
+      "exit_code": 0
+    },
+    "result": {
+      "benchmark": "heterobench-one-head-attention",
+      "exit_code": 0,
+      "seconds": 1966.7,
+      "mapper_calls": 3,
+      "fallback_rounds": 0,
+      "repairs": "-",
+      "api_calls": 4,
+      "api_failed": 0,
+      "input_tokens": 17841,
+      "cached_tokens": 0,
+      "output_tokens": 12070,
+      "reasoning_tokens": 8865,
+      "usd_estimate": 0.0078,
+      "kernel": "attention_hw",
+      "final_verification": "pass",
+      "best_pragmas": {
+        "__PARA__L2": "4"
+      },
+      "cycles": "122094",
+      "latency_source": "rtl_cosim_total_cycles",
+      "rtl executions": "3",
+      "rtl avg cycles": "40698",
+      "static control steps": "5329",
+      "states": "5841",
+      "FF utilization": "22780",
+      "DSP utilization": "0",
+      "frequency (MHz)": "100.0",
+      "estimated area": "31558.183333333334",
+      "registers": "364",
+      "dse_points": [
+        {
+          "status": "success",
+          "cycles": "122196",
+          "pragmas": {}
+        },
+        {
+          "status": "success",
+          "cycles": "122265",
+          "pragmas": {
+            "__PARA__L2": "8"
+          }
+        },
+        {
+          "status": "success",
+          "cycles": "122094",
+          "pragmas": {
+            "__PARA__L2": "4"
+          }
+        },
+        {
+          "status": "success",
+          "cycles": "122136",
+          "pragmas": {
+            "__PARA__L2": "2"
+          }
+        }
+      ],
+      "default_cycles": "122196"
+    }
+  },
+  {
+    "model": "luna",
+    "benchmark": "heterobench-parallelize-particle",
+    "configuration": {
+      "benchmark": "heterobench-parallelize-particle",
+      "configuration": "sol_cosim",
+      "started_utc": "2026-11-22T08:33:07.115523+00:00",
+      "mapper_model": "gpt-6-luna",
+      "dse_model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "hls_workers": 1,
+      "docker_image": "agostini01/soda",
+      "hls_point_budget_per_attempt": 4,
+      "hls_timeout_seconds": 600.0,
+      "input_sha256": "93d0023e6185f52af9a45416c458fbd514d531f8df62ff244c9f059b42b9b64a",
+      "ended_utc": "2026-11-22T08:39:11.642466+00:00",
+      "seconds": 364.5,
+      "exit_code": 0
+    },
+    "result": {
+      "benchmark": "heterobench-parallelize-particle",
+      "exit_code": 0,
+      "seconds": 364.5,
+      "mapper_calls": 2,
+      "fallback_rounds": 0,
+      "repairs": "unsupported_intrinsic:repaired",
+      "api_calls": 4,
+      "api_failed": 0,
+      "input_tokens": 15159,
+      "cached_tokens": 0,
+      "output_tokens": 9118,
+      "reasoning_tokens": 5465,
+      "usd_estimate": 0.0061,
+      "kernel": "particle_simulation_hw",
+      "final_verification": "pass",
+      "best_pragmas": {
+        "__PARA__L1": "8"
+      },
+      "cycles": "70101",
+      "latency_source": "rtl_cosim_total_cycles",
+      "rtl executions": "3",
+      "rtl avg cycles": "23367",
+      "static control steps": "440",
+      "states": "512",
+      "FF utilization": "12173",
+      "DSP utilization": "0",
+      "frequency (MHz)": "100.0",
+      "estimated area": "34488.0",
+      "registers": "348",
+      "dse_points": [
+        {
+          "status": "failed",
+          "cycles": "",
+          "pragmas": {}
+        },
+        {
+          "status": "success",
+          "cycles": "70227",
+          "pragmas": {}
+        },
+        {
+          "status": "success",
+          "cycles": "70299",
+          "pragmas": {
+            "__PARA__L0": "8"
+          }
+        },
+        {
+          "status": "success",
+          "cycles": "70101",
+          "pragmas": {
+            "__PARA__L1": "8"
+          }
+        },
+        {
+          "status": "success",
+          "cycles": "70329",
+          "pragmas": {
+            "__PARA__L0": "4"
+          }
+        }
+      ],
+      "default_cycles": "70227"
+    }
+  }
+]

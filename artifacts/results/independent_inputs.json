@@ -1,0 +1,147 @@
+{
+  "description": "Experiment 2: independent-input correctness. Frozen SHARPE-generated host+kernel vs original reference on fixed-size inputs disjoint from SHARPE verification inputs (seeds 100+). Whole-application end-to-end comparison.",
+  "notes": {
+    "3d-rendering": "FULL per-pixel bit8 frame-buffer comparison (not shaded/not-shaded). Independent inputs = original mesh under small rigid translations; purely random triangles crash the reference rasterizer (restricted input domain).",
+    "spam-filter": "Generated kernel offloads only the gradient-update step; sigmoid/expf stays on the SW host, so there is NO expf approximation in hardware and outputs are bitwise identical.",
+    "particle": "Independent inputs keep one particle per grid cell with randomized in-cell offset and velocity; clustering overflows the fixed-size grid and crashes the reference (restricted input domain).",
+    "optical-flow": "verify.json defines no tolerance; we fixed abs 1e-6 / rel 1e-4 for this test.",
+    "input-counts": "spam/face/digit use 5 inputs, optical 3, others 20, due to per-input native runtime. All seeds disjoint from SHARPE verification (0-2)."
+  },
+  "results": [
+    {
+      "app": "3d-rendering",
+      "status": "pass",
+      "n_inputs": 20,
+      "seed_window": [
+        100,
+        120
+      ],
+      "integer": true,
+      "abs_tol": 0.0,
+      "rel_tol": 0.0,
+      "max_abs_err": 0.0,
+      "max_rel_err": 0.0,
+      "detail": ""
+    },
+    {
+      "app": "digit-recognition",
+      "status": "pass",
+      "n_inputs": 5,
+      "seed_window": [
+        100,
+        105
+      ],
+      "integer": true,
+      "abs_tol": 0.0,
+      "rel_tol": 0.0,
+      "max_abs_err": 0.0,
+      "max_rel_err": 0.0,
+      "detail": ""
+    },
+    {
+      "app": "spam-filter",
+      "status": "pass",
+      "n_inputs": 5,
+      "seed_window": [
+        100,
+        105
+      ],
+      "integer": false,
+      "abs_tol": 1e-06,
+      "rel_tol": 0.0001,
+      "max_abs_err": 0.0,
+      "max_rel_err": 0.0,
+      "detail": ""
+    },
+    {
+      "app": "face-detection",
+      "status": "pass",
+      "n_inputs": 5,
+      "seed_window": [
+        100,
+        105
+      ],
+      "integer": true,
+      "abs_tol": 0.0,
+      "rel_tol": 0.0,
+      "max_abs_err": 0.0,
+      "max_rel_err": 0.0,
+      "detail": ""
+    },
+    {
+      "app": "optical-flow",
+      "status": "pass",
+      "n_inputs": 3,
+      "seed_window": [
+        100,
+        103
+      ],
+      "integer": false,
+      "abs_tol": 1e-06,
+      "rel_tol": 0.0001,
+      "max_abs_err": 0.0,
+      "max_rel_err": 0.0,
+      "detail": ""
+    },
+    {
+      "app": "canny",
+      "status": "pass",
+      "n_inputs": 20,
+      "seed_window": [
+        100,
+        120
+      ],
+      "integer": null,
+      "abs_tol": 0.0,
+      "rel_tol": 0.0,
+      "max_abs_err": 0.0,
+      "max_rel_err": 0.0,
+      "detail": ""
+    },
+    {
+      "app": "cnn",
+      "status": "pass",
+      "n_inputs": 20,
+      "seed_window": [
+        100,
+        120
+      ],
+      "integer": null,
+      "abs_tol": 1e-09,
+      "rel_tol": 1e-09,
+      "max_abs_err": 0.0,
+      "max_rel_err": 0.0,
+      "detail": ""
+    },
+    {
+      "app": "attention",
+      "status": "pass",
+      "n_inputs": 20,
+      "seed_window": [
+        100,
+        120
+      ],
+      "integer": null,
+      "abs_tol": 1e-09,
+      "rel_tol": 1e-09,
+      "max_abs_err": 2.353672812205332e-14,
+      "max_rel_err": 5.1984773026599975e-14,
+      "detail": ""
+    },
+    {
+      "app": "particle",
+      "status": "pass",
+      "n_inputs": 20,
+      "seed_window": [
+        100,
+        120
+      ],
+      "integer": null,
+      "abs_tol": 1e-09,
+      "rel_tol": 1e-09,
+      "max_abs_err": 0.0,
+      "max_rel_err": 0.0,
+      "detail": ""
+    }
+  ]
+}

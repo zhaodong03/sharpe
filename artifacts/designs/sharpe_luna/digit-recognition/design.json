@@ -1,0 +1,35 @@
+{
+  "kernel": "digitrec_kernel",
+  "partition_mode": "application",
+  "selected_design": {
+    "step": 1,
+    "design": {
+      "__PARA__L0": "2"
+    },
+    "result": {
+      "cycles": "252252238 (0%)",
+      "latency_source": "rtl_cosim_total_cycles",
+      "lut utilization": "0 (0%)",
+      "FF utilization": "6501 (0%)",
+      "BRAM utilization": "0 (0%)",
+      "DSP utilization": "4 (0%)",
+      "URAM utilization": "0 (0%)",
+      "states": "63",
+      "frequency (MHz)": "100.04802302103562",
+      "estimated area": "14661.0",
+      "registers": "167",
+      "static control steps": "63",
+      "rtl executions": "1",
+      "rtl avg cycles": "252252238"
+    }
+  },
+  "verification": {
+    "status": "pass",
+    "detail": "Functional equivalence verified against golden reference."
+  },
+  "files": {
+    "digitrec_kernel.cpp": "05bb30e001d2d593aa341421268698e9d2d79449bfae7a412a4933241e084db7",
+    "sw_host.cpp": "6c5b8486949a19f3c428b207c9e088e530a60e6108c684a70f98be5554e74e1c",
+    "typedefs.h": "778c81f234c7cea77635c48cc783ddf0cdde616f2f15577551946c5a9167d81b"
+  }
+}

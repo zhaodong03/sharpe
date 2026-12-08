@@ -1,0 +1,26 @@
+{
+  "name": "3d-rendering",
+  "partition_mode": "application",
+  "sources": [
+    "benchmarks/3d-rendering/src/host/3d_rendering_host.cpp",
+    "benchmarks/3d-rendering/src/host/utils.cpp",
+    "benchmarks/3d-rendering/src/host/check_result.cpp"
+  ],
+  "candidate_sources": [
+    "benchmarks/3d-rendering/src/host/3d_rendering_host.cpp",
+    "benchmarks/3d-rendering/src/host/utils.cpp",
+    "benchmarks/3d-rendering/src/host/check_result.cpp"
+  ],
+  "original_kernel": "benchmarks/3d-rendering/src/sw/rendering_sw.cpp",
+  "original_top": "rendering_sw",
+  "include_dirs": [
+    "benchmarks/3d-rendering/src/host",
+    "benchmarks/3d-rendering/src/sw"
+  ],
+  "defines": [
+    "SW"
+  ],
+  "output_artifact": "outputs.txt",
+  "compiler": "g++",
+  "std": "c++14"
+}

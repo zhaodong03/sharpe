@@ -1,0 +1,41 @@
+{
+  "applications": [
+    "3d-rendering",
+    "digit-recognition",
+    "spam-filter",
+    "face-detection",
+    "optical-flow",
+    "heterobench-canny-edge-detection",
+    "heterobench-convolutional-neural-network",
+    "heterobench-one-head-attention",
+    "heterobench-parallelize-particle"
+  ],
+  "models": [
+    "gpt-6-sol",
+    "gpt-6-luna"
+  ],
+  "reasoning_effort": "medium",
+  "max_output_tokens": 20000,
+  "api_timeout_seconds": 600,
+  "api_max_attempts": 2,
+  "outer_iterations": 3,
+  "hls_points_per_attempt": 4,
+  "hls_workers": 1,
+  "bambu_image_id": "sha256:108c3a7602d6735158e131f576b4841a423b4657dd5681dcdfd12a01b8c37632",
+  "bambu_revision": "c2ba6936ca2ed63137095fea0b630a1c66e20e63",
+  "max_sim_cycles": 2000000000,
+  "cosim_timeout_note": "First seven Sol SHARPE applications: 3600 seconds; later digit/spam, Luna and baseline evaluations: 14400 seconds.",
+  "usd_per_million_input_cached_output": {
+    "gpt-6-sol": [
+      2,
+      0.2,
+      10
+    ],
+    "gpt-6-luna": [
+      0.1,
+      0.01,
+      0.5
+    ]
+  },
+  "cost_note": "OpenAI standard per-token prices (input, cached input, output); cache-write charges are not included. Output includes reasoning tokens. Sol single-pass 3D cost includes original generation usage and final re-evaluation timing."
+}
